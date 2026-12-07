@@ -1249,5 +1249,160 @@
       }
     ],
     "starter": "fractionated-all-three-cycle-dynamic-smoke"
+  },
+  "qspquest_cruikshank_2026_pnh_crovalimab/0.1.0": {
+    "archive_sha256": "5f1b42de9f7b595da5c9c60b0b77047a880766f4e206a71efc35e4c79543c618",
+    "starter": "pnh-type-mix",
+    "readouts": [
+      {
+        "kind": "output",
+        "name": "hemoglobin",
+        "meaning": "Modeled hemoglobin concentration"
+      },
+      {
+        "kind": "output",
+        "name": "ldh_activity",
+        "meaning": "Modeled lactate dehydrogenase activity"
+      },
+      {
+        "kind": "output",
+        "name": "free_drug",
+        "meaning": "Free drug concentration"
+      },
+      {
+        "kind": "output",
+        "name": "c3_fragments_fold",
+        "meaning": "Erythrocyte-bound C3 fragments relative to baseline"
+      },
+      {
+        "kind": "output",
+        "name": "free_c5",
+        "meaning": "Unbound complement C5 concentration"
+      }
+    ]
+  },
+  "qspquest_cruikshank_2026_pnh_eculizumab/0.1.0": {
+    "archive_sha256": "ff604b4fb99eae26f2707e843d901d3ddd9adae905f776267d1d09da67e62b77",
+    "starter": "pnh-type-mix",
+    "readouts": [
+      {
+        "kind": "output",
+        "name": "hemoglobin",
+        "meaning": "Modeled hemoglobin concentration"
+      },
+      {
+        "kind": "output",
+        "name": "ldh_activity",
+        "meaning": "Modeled lactate dehydrogenase activity"
+      },
+      {
+        "kind": "output",
+        "name": "free_drug",
+        "meaning": "Free drug concentration"
+      },
+      {
+        "kind": "output",
+        "name": "c3_fragments_fold",
+        "meaning": "Erythrocyte-bound C3 fragments relative to baseline"
+      },
+      {
+        "kind": "output",
+        "name": "free_c5",
+        "meaning": "Unbound complement C5 concentration"
+      }
+    ]
+  },
+  "qspquest_cruikshank_2026_pnh_iptacopan/0.1.0": {
+    "archive_sha256": "dec47370627786246f120c1ed3b199e9e2ee9a1203e66add5fc0601bbe9ea060",
+    "starter": "pnh-type-mix",
+    "readouts": [
+      {
+        "kind": "output",
+        "name": "hemoglobin",
+        "meaning": "Modeled hemoglobin concentration"
+      },
+      {
+        "kind": "output",
+        "name": "ldh_activity",
+        "meaning": "Modeled lactate dehydrogenase activity"
+      },
+      {
+        "kind": "output",
+        "name": "free_drug",
+        "meaning": "Free drug concentration"
+      },
+      {
+        "kind": "output",
+        "name": "c3_fragments_fold",
+        "meaning": "Erythrocyte-bound C3 fragments relative to baseline"
+      },
+      {
+        "kind": "output",
+        "name": "free_factor_b",
+        "meaning": "Unbound complement factor B concentration"
+      }
+    ]
+  },
+  "qspquest_cruikshank_2026_pnh_pegcetacoplan/0.1.0": {
+    "archive_sha256": "599f91a95459288866be2b6a80777ee7e3aa49cfed1ad200c139830bf76b275d",
+    "starter": "pnh-type-mix",
+    "readouts": [
+      {
+        "kind": "output",
+        "name": "hemoglobin",
+        "meaning": "Modeled hemoglobin concentration"
+      },
+      {
+        "kind": "output",
+        "name": "ldh_activity",
+        "meaning": "Modeled lactate dehydrogenase activity"
+      },
+      {
+        "kind": "output",
+        "name": "free_drug",
+        "meaning": "Free drug concentration"
+      },
+      {
+        "kind": "output",
+        "name": "c3_fragments_fold",
+        "meaning": "Erythrocyte-bound C3 fragments relative to baseline"
+      },
+      {
+        "kind": "output",
+        "name": "free_c3",
+        "meaning": "Unbound complement C3 concentration"
+      }
+    ]
+  },
+  "qspquest_cruikshank_2026_pnh_ravulizumab/0.1.0": {
+    "archive_sha256": "d31a948cb5d6da09f80012bad09cf4ecb85cceb12514ae15ef9c6003cb31ab43",
+    "starter": "pnh-type-mix",
+    "readouts": [
+      {
+        "kind": "output",
+        "name": "hemoglobin",
+        "meaning": "Modeled hemoglobin concentration"
+      },
+      {
+        "kind": "output",
+        "name": "ldh_activity",
+        "meaning": "Modeled lactate dehydrogenase activity"
+      },
+      {
+        "kind": "output",
+        "name": "free_drug",
+        "meaning": "Free drug concentration"
+      },
+      {
+        "kind": "output",
+        "name": "c3_fragments_fold",
+        "meaning": "Erythrocyte-bound C3 fragments relative to baseline"
+      },
+      {
+        "kind": "output",
+        "name": "free_c5",
+        "meaning": "Unbound complement C5 concentration"
+      }
+    ]
   }
 }

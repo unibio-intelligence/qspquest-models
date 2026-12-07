@@ -1,0 +1,21 @@
+{
+  "model_kind": "qspquest_equation_translation",
+  "source_dois": [
+    "10.1002/cpt.70317"
+  ],
+  "reproduced": "Eculizumab dynamics and the 366-day mixed-PNH regimen specified in Data S2. The QSPQuest trajectory matched the independently integrated Data S2 equations at 367 daily times. The sampled free C5 and drug exposure curves in Figure 2 and the LDH curve in Figure 3 agreed approximately. Hemoglobin in Figure 3 and late C3 fragment fold change in Figure 6 differed.",
+  "not_reproduced": [
+    "Direct runtime comparison with MATLAB SimBiology",
+    "Clinical series, population fitting and published uncertainty bands"
+  ],
+  "unit_scope": "The preset uses days, micromoles for dose amounts, and unit-labeled output coordinates. Comprehensive dimensional qualification is open.",
+  "rights": {
+    "implementation": "Apache-2.0 for the QSPQuest implementation and packaging",
+    "original_projects": "Data S2 is cited and excluded."
+  },
+  "source_attribution": {
+    "paper_year": 2026,
+    "paper_doi": "10.1002/cpt.70317"
+  },
+  "modification_notice": "QSPQuest implementation of the scientific equations. Surface and dose states use equivalent total-surface or amount coordinates."
+}

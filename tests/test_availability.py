@@ -40,9 +40,9 @@ class AvailabilityTests(unittest.TestCase):
                 self.assertIn('Source replay available', card)
             else:
                 self.assertIn('Runnable', card)
-        self.assertEqual(self.library.availability_counts['selected_model_identities'], 62)
-        self.assertEqual(self.library.availability_counts['versioned_archives'], 62)
-        self.assertEqual(self.library.availability_counts['selected_preset_requests'], 631)
+        self.assertEqual(self.library.availability_counts['selected_model_identities'], 67)
+        self.assertEqual(self.library.availability_counts['versioned_archives'], 67)
+        self.assertEqual(self.library.availability_counts['selected_preset_requests'], 636)
 
     def test_rat_serotype_receptor_pools_are_coupled_across_all_execution_surfaces(self):
         from xml.etree import ElementTree as ET

@@ -1,0 +1,83 @@
+{
+  "scenario_id": "pnh-type-mix",
+  "archive_sha256": "5f1b42de9f7b595da5c9c60b0b77047a880766f4e206a71efc35e4c79543c618",
+  "engine_identity": {
+    "model_content_hash": "sha256:996c2b940625f64b7678619ebb4fbb2754be3413adbd221d9eac7743a1c2045b",
+    "spec_version": "qspquest.spec/0.1",
+    "compiler_version": "qspquest/0.1.1",
+    "compiler_source_sha256": "sha256:d4bc9c151b9406df2d76c4701b1ec7500feae0e1581197d14a356c1538ddc6e5",
+    "rustc_version": "rustc 1.98.1 (48a229cea 2026-09-01)",
+    "target": "x86_64-unknown-linux-gnu",
+    "build_profile": "release",
+    "rustflags_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bound_value_hash": "sha256:e5f9ae090777e312ef6ed101400f888652a5207ab611c2c48a0decfe10dd1f83",
+    "run_request_hash": "sha256:5e9c8d3a8fa32b0a2014c89d62b021216b61ed7747dcb7b6c4980f6c32bfe065",
+    "backend": "diffsol",
+    "backend_version": "0.18.0+git:883d9a09238c2e0b465f0f1549c462b8c38ea1b2",
+    "algorithm": "bdf"
+  },
+  "rows": 601,
+  "time_unit": "d",
+  "columns": [
+    {
+      "name": "hemoglobin",
+      "unit": "g/L",
+      "first": 90.81822342367823,
+      "last": 110.3134038839286,
+      "minimum": 90.81822342367823,
+      "minimum_time": 0.0,
+      "minimum_side": "post",
+      "maximum": 111.80889339234972,
+      "maximum_time": 178.0,
+      "maximum_side": "post"
+    },
+    {
+      "name": "ldh_activity",
+      "unit": "umol/min/L",
+      "first": 1661.3782807842967,
+      "last": 199.6404850066379,
+      "minimum": 199.63891359218792,
+      "minimum_time": 579.0,
+      "minimum_side": "post",
+      "maximum": 1661.3782807842967,
+      "maximum_time": 0.0,
+      "maximum_side": "post"
+    },
+    {
+      "name": "free_drug",
+      "unit": "mg/L",
+      "first": 329.99056043289505,
+      "last": 134.9193178885709,
+      "minimum": 81.96634164312117,
+      "minimum_time": 588.0,
+      "minimum_side": "post",
+      "maximum": 329.99056043289505,
+      "maximum_time": 0.0,
+      "maximum_side": "post"
+    },
+    {
+      "name": "c3_fragments_fold",
+      "unit": "1",
+      "first": 1.0,
+      "last": 1.7833583035044682,
+      "minimum": 0.9999998877067026,
+      "minimum_time": 1.0,
+      "minimum_side": "post",
+      "maximum": 1.7848594254907677,
+      "maximum_time": 401.0,
+      "maximum_side": "post"
+    },
+    {
+      "name": "free_c5",
+      "unit": "mg/L",
+      "first": 98.10842074018706,
+      "last": 0.018800737775886145,
+      "minimum": 0.008322970812864497,
+      "minimum_time": 1.0,
+      "minimum_side": "post",
+      "maximum": 98.10842074018706,
+      "maximum_time": 0.0,
+      "maximum_side": "post"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_machine_readable_listing_and_scenarios(self):
         listing = self.cli('--format', 'json')
         self.assertEqual(listing.returncode, 0, listing.stderr)
-        self.assertEqual(len(json.loads(listing.stdout)), 62)
+        self.assertEqual(len(json.loads(listing.stdout)), 67)
         scenarios = self.cli('--model', 'qspquest_serkland_2025_rituximab_ms_pkpd', '--format', 'json')
         self.assertEqual(scenarios.returncode, 0, scenarios.stderr)
         self.assertIn('population-typical-1000mg-full-ode', json.loads(scenarios.stdout))
@@ -231,7 +231,7 @@ class ErrorContractTests(unittest.TestCase):
         stdout = io.StringIO()
         with patch.dict(os.environ, {'QSPQUEST_LIBRARY_DIR': str(ROOT)}), contextlib.redirect_stdout(stdout):
             main(['--format', 'json'])
-        self.assertEqual(len(json.loads(stdout.getvalue())), 62)
+        self.assertEqual(len(json.loads(stdout.getvalue())), 67)
 
 
 if __name__ == '__main__':

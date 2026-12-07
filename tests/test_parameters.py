@@ -28,7 +28,7 @@ class ParameterMetadataTests(unittest.TestCase):
     def test_stored_records_match_the_generator(self):
         import build_parameter_metadata
         count, stale = build_parameter_metadata.build(check_only=True)
-        self.assertEqual(count, 62)
+        self.assertEqual(count, 67)
         self.assertEqual(stale, [])
 
     def test_rituximab_roles_follow_the_source_fit(self):

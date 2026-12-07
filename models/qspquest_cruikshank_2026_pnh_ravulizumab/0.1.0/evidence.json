@@ -1,0 +1,39 @@
+{
+  "schema": "qspquest.models.simulation-evidence/v2",
+  "model_id": "qspquest_cruikshank_2026_pnh_ravulizumab",
+  "model_version": "0.1.0",
+  "omex_sha256": "d31a948cb5d6da09f80012bad09cf4ecb85cceb12514ae15ef9c6003cb31ab43",
+  "publication_status": "approved",
+  "scope": "Deterministic mixed-PNH preset with daily post-event samples and an independent SciPy comparison of the translated dynamics.",
+  "fitting_supported": false,
+  "fit_ready": false,
+  "cases": [
+    {
+      "scenario_id": "pnh-type-mix",
+      "status": "executed",
+      "engine_identity": {
+        "model_content_hash": "sha256:bd30d88b2e15ad7afa5be495643eb4e05e31e590d846a4c81b5952cac3db62e7",
+        "spec_version": "qspquest.spec/0.1",
+        "compiler_version": "qspquest/0.1.1",
+        "compiler_source_sha256": "sha256:d4bc9c151b9406df2d76c4701b1ec7500feae0e1581197d14a356c1538ddc6e5",
+        "rustc_version": "rustc 1.98.1 (48a229cea 2026-09-01)",
+        "target": "x86_64-unknown-linux-gnu",
+        "build_profile": "release",
+        "rustflags_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bound_value_hash": "sha256:a750da80d97f9ebadd19e7cc0d4382ef6fa4fae895dcc201ce0a1b2c475ca3cb",
+        "run_request_hash": "sha256:926f24b45746eed09b573e708f7f003a8db3127bfd988505c2113f94993b4ddb",
+        "backend": "diffsol",
+        "backend_version": "0.18.0+git:883d9a09238c2e0b465f0f1549c462b8c38ea1b2",
+        "algorithm": "bdf"
+      },
+      "files": {
+        "qspquest_csv": {
+          "path": "results/pnh-type-mix/qspquest.csv.gz",
+          "sha256": "3e3c97e4c0402522e4e39065aa58262bc0d48ec67498d583d8fa3399e89464b0",
+          "uncompressed_sha256": "68a09ca89925ea02e02f2b912f9998b1d548be4d4734ca3edbb26e5b79a03803",
+          "compression": "gzip"
+        }
+      }
+    }
+  ]
+}

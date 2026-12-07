@@ -7,7 +7,7 @@ the hosted service at [biologics.unibiointelligence.com](https://biologics.unibi
 **[Choose a model](MODEL_CATALOG.md)** · **[Run the example below](#run-a-rituximab-model)** ·
 **[Preview a stored result](tutorials/understand-results.md#read-a-stored-result)**
 
-The library contains 62 simulation models. Together they provide 631 preset experiments.
+The library contains 67 simulation models. Together they provide 636 preset experiments.
 Examples use fixed parameters, their units have not been independently checked,
 and they are not intended for clinical dose selection.
 

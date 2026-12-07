@@ -32493,6 +32493,1873 @@
      "hold_reason": null
     }
    ]
+  },
+  "qspquest_cruikshank_2026_pnh_crovalimab": {
+   "version": "0.1.0",
+   "archive_sha256": "5f1b42de9f7b595da5c9c60b0b77047a880766f4e206a71efc35e4c79543c618",
+   "scenarios": [
+    {
+     "id": "pnh-type-mix",
+     "name": null,
+     "purpose": null,
+     "kind": "simulation",
+     "source_type": null,
+     "input_basis": "native_request",
+     "time_range": {
+      "start": 0.0,
+      "end": 600.0,
+      "unit": "d"
+     },
+     "regimen": {
+      "administrations": 26,
+      "doses": [
+       {
+        "time": 0.0,
+        "time_unit": "d",
+        "amount": 6.896551724137931,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_central_amount",
+        "target_readable_name": "dose_crov_central_amount"
+       },
+       {
+        "time": 1.0,
+        "time_unit": "d",
+        "amount": 2.3448275862068964,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 7.0,
+        "time_unit": "d",
+        "amount": 2.3448275862068964,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 14.0,
+        "time_unit": "d",
+        "amount": 2.3448275862068964,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 21.0,
+        "time_unit": "d",
+        "amount": 2.3448275862068964,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 28.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 56.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 84.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 112.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 140.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 168.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 196.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 224.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 252.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 280.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 308.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 336.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 364.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 392.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 420.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 448.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 476.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 504.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 532.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 560.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       },
+       {
+        "time": 588.0,
+        "time_unit": "d",
+        "amount": 4.689655172413793,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_crov_sc_amount",
+        "target_readable_name": "dose_crov_sc_amount"
+       }
+      ],
+      "truncated": false
+     },
+     "hold_reason": null
+    }
+   ]
+  },
+  "qspquest_cruikshank_2026_pnh_eculizumab": {
+   "version": "0.1.0",
+   "archive_sha256": "ff604b4fb99eae26f2707e843d901d3ddd9adae905f776267d1d09da67e62b77",
+   "scenarios": [
+    {
+     "id": "pnh-type-mix",
+     "name": null,
+     "purpose": null,
+     "kind": "simulation",
+     "source_type": null,
+     "input_basis": "native_request",
+     "time_range": {
+      "start": 0.0,
+      "end": 366.0,
+      "unit": "d"
+     },
+     "regimen": {
+      "administrations": 29,
+      "doses": [
+       {
+        "time": 1.0,
+        "time_unit": "d",
+        "amount": 4.054054054054054,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 8.0,
+        "time_unit": "d",
+        "amount": 4.054054054054054,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 15.0,
+        "time_unit": "d",
+        "amount": 4.054054054054054,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 22.0,
+        "time_unit": "d",
+        "amount": 4.054054054054054,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 29.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 43.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 57.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 71.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 85.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 99.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 113.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 127.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 141.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 155.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 169.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 183.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 197.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 211.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 225.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 239.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 253.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 267.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 281.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 295.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 309.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 323.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 337.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 351.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       },
+       {
+        "time": 365.0,
+        "time_unit": "d",
+        "amount": 6.081081081081081,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_ecu",
+        "target_readable_name": "dose_ecu"
+       }
+      ],
+      "truncated": false
+     },
+     "hold_reason": null
+    }
+   ]
+  },
+  "qspquest_cruikshank_2026_pnh_iptacopan": {
+   "version": "0.1.0",
+   "archive_sha256": "dec47370627786246f120c1ed3b199e9e2ee9a1203e66add5fc0601bbe9ea060",
+   "scenarios": [
+    {
+     "id": "pnh-type-mix",
+     "name": null,
+     "purpose": null,
+     "kind": "simulation",
+     "source_type": null,
+     "input_basis": "native_request",
+     "time_range": {
+      "start": 0.0,
+      "end": 500.0,
+      "unit": "d"
+     },
+     "regimen": {
+      "administrations": 1001,
+      "doses": [
+       {
+        "time": 0.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 0.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 1.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 1.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 2.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 2.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 3.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 3.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 4.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 4.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 5.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 5.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 6.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 6.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 7.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 7.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 8.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 8.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 9.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 9.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 10.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 10.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 11.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 11.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 12.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 12.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 13.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 13.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 14.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 14.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 15.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 15.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 16.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 16.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 17.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 17.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 18.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 18.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 19.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 19.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 20.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 20.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 21.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 21.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 22.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 22.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 23.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 23.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 24.0,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       },
+       {
+        "time": 24.5,
+        "time_unit": "d",
+        "amount": 419.2872117400419,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_ipt_sc",
+        "target_readable_name": "dose_ipt_sc"
+       }
+      ],
+      "truncated": true
+     },
+     "hold_reason": null
+    }
+   ]
+  },
+  "qspquest_cruikshank_2026_pnh_pegcetacoplan": {
+   "version": "0.1.0",
+   "archive_sha256": "599f91a95459288866be2b6a80777ee7e3aa49cfed1ad200c139830bf76b275d",
+   "scenarios": [
+    {
+     "id": "pnh-type-mix",
+     "name": null,
+     "purpose": null,
+     "kind": "simulation",
+     "source_type": null,
+     "input_basis": "native_request",
+     "time_range": {
+      "start": 0.0,
+      "end": 462.0,
+      "unit": "d"
+     },
+     "regimen": {
+      "administrations": 133,
+      "doses": [
+       {
+        "time": 0.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 7.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 14.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 21.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 28.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 35.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 42.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 49.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 56.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 63.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 70.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 77.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 84.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 91.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 98.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 105.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 112.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 119.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 126.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 133.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 140.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 147.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 154.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 161.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 168.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 175.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 182.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 189.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 196.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 203.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 210.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 217.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 224.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 231.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 238.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 245.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 252.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 259.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 266.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 273.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 280.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 287.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 294.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 301.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 308.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 315.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 322.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 329.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 336.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       },
+       {
+        "time": 343.0,
+        "time_unit": "d",
+        "amount": 24.82758620689655,
+        "unit": "umol",
+        "delivery": "bolus",
+        "target": "dose_peg_sc_amount",
+        "target_readable_name": "dose_peg_sc_amount"
+       }
+      ],
+      "truncated": true
+     },
+     "hold_reason": null
+    }
+   ]
+  },
+  "qspquest_cruikshank_2026_pnh_ravulizumab": {
+   "version": "0.1.0",
+   "archive_sha256": "d31a948cb5d6da09f80012bad09cf4ecb85cceb12514ae15ef9c6003cb31ab43",
+   "scenarios": [
+    {
+     "id": "pnh-type-mix",
+     "name": null,
+     "purpose": null,
+     "kind": "simulation",
+     "source_type": null,
+     "input_basis": "native_request",
+     "time_range": {
+      "start": 0.0,
+      "end": 2045.0,
+      "unit": "d"
+     },
+     "regimen": {
+      "administrations": 38,
+      "doses": [
+       {
+        "time": 1.0,
+        "time_unit": "d",
+        "amount": 18.243243243243242,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 15.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 71.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 127.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 183.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 239.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 295.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 351.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 407.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 463.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 519.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 575.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 631.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 687.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 743.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 799.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 855.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 911.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 967.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1023.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1079.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1135.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1191.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1247.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1303.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1359.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1415.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1471.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1527.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1583.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1639.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1695.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1751.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1807.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1863.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1919.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 1975.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       },
+       {
+        "time": 2031.0,
+        "time_unit": "d",
+        "amount": 22.2972972972973,
+        "unit": "umol",
+        "delivery": "infusion",
+        "target": "dose_retina_rav",
+        "target_readable_name": "dose_retina_rav"
+       }
+      ],
+      "truncated": false
+     },
+     "hold_reason": null
+    }
+   ]
   }
  }
 }
