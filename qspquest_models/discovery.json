@@ -1794,6 +1794,682 @@
     }
    }
   },
+  "qspquest_cruikshank_2026_pnh_crovalimab": {
+   "citations": [
+    {
+     "doi": "10.1002/cpt.70317",
+     "pmid": "42141707",
+     "pmcid": "PMC13339265",
+     "title": "Systems Pharmacology Approach to Paroxysmal Nocturnal Hemoglobinuria: Quantitative Framework for Biomarker Dynamics across Multi-Mechanistic Therapies",
+     "journal": "Clinical pharmacology and therapeutics",
+     "year": 2026,
+     "first_author": "Cruikshank"
+    }
+   ],
+   "context": "clinical",
+   "species": [
+    {
+     "id": "NCBITaxon:9606",
+     "label": "Homo sapiens",
+     "synonyms": [
+      "human"
+     ]
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Crovalimab",
+     "id": "NCIT:C169867",
+     "label": "Crovalimab",
+     "synonyms": [
+      "RO7112689",
+      "SKY59"
+     ],
+     "modality": "monoclonal_antibody"
+    }
+   ],
+   "modalities": [
+    {
+     "key": "monoclonal_antibody",
+     "id": "NCIT:C20401",
+     "label": "Monoclonal Antibody"
+    }
+   ],
+   "targets": [
+    {
+     "symbol": "C5",
+     "id": "HGNC:1331",
+     "label": "complement C5",
+     "synonyms": [
+      "CPAMD4",
+      "C5a",
+      "C5b",
+      "prepro-C5",
+      "C5a anaphylatoxin"
+     ],
+     "uniprot": "P01031"
+    }
+   ],
+   "indications": [
+    {
+     "id": "MONDO:0100244",
+     "label": "paroxysmal nocturnal hemoglobinuria",
+     "synonyms": [
+      "Marchiafava-Micheli disease",
+      "PNH",
+      "acquired paroxysmal nocturnal hemoglobinuria",
+      "hereditary paroxysmal nocturnal hemoglobinuria",
+      "inherited paroxysmal nocturnal hemoglobinuria",
+      "paroxysmal hemoglobinuria"
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "key": "intravenous",
+     "id": "NCIT:C38276",
+     "label": "Intravenous Route of Administration"
+    },
+    {
+     "key": "subcutaneous",
+     "id": "NCIT:C38299",
+     "label": "Subcutaneous Route of Administration"
+    }
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": {
+      "label": "Hemoglobin",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "g/L"
+    },
+    "ldh_activity": {
+     "analyte": {
+      "label": "Lactate dehydrogenase",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "umol/(min.L)"
+    },
+    "free_drug": {
+     "analyte": {
+      "label": "Crovalimab",
+      "id": "NCIT:C169867"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    },
+    "c3_fragments_fold": {
+     "analyte": {
+      "label": "Erythrocyte-bound C3 fragments",
+      "id": null
+     },
+     "quantity": "fraction",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "1"
+    },
+    "free_c5": {
+     "analyte": {
+      "label": "C5",
+      "id": "HGNC:1331"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    }
+   }
+  },
+  "qspquest_cruikshank_2026_pnh_eculizumab": {
+   "citations": [
+    {
+     "doi": "10.1002/cpt.70317",
+     "pmid": "42141707",
+     "pmcid": "PMC13339265",
+     "title": "Systems Pharmacology Approach to Paroxysmal Nocturnal Hemoglobinuria: Quantitative Framework for Biomarker Dynamics across Multi-Mechanistic Therapies",
+     "journal": "Clinical pharmacology and therapeutics",
+     "year": 2026,
+     "first_author": "Cruikshank"
+    }
+   ],
+   "context": "clinical",
+   "species": [
+    {
+     "id": "NCBITaxon:9606",
+     "label": "Homo sapiens",
+     "synonyms": [
+      "human"
+     ]
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Eculizumab",
+     "id": "NCIT:C48386",
+     "label": "Eculizumab",
+     "synonyms": [
+      "ABP 959",
+      "ABP-959",
+      "ABP959",
+      "Alexion",
+      "BCD 148",
+      "BCD-148",
+      "BCD148",
+      "Eculizumab Biosimilar ABP 959",
+      "Eculizumab Biosimilar BCD-148",
+      "Eculizumab Biosimilar SB12",
+      "Eculizumab-beke",
+      "Eculizumab-epys",
+      "Elizaria",
+      "Monoclonal antibody 5G1.1",
+      "SB 12",
+      "SB-12",
+      "SB12",
+      "Soliris",
+      "h5G1.1"
+     ],
+     "modality": "monoclonal_antibody"
+    }
+   ],
+   "modalities": [
+    {
+     "key": "monoclonal_antibody",
+     "id": "NCIT:C20401",
+     "label": "Monoclonal Antibody"
+    }
+   ],
+   "targets": [
+    {
+     "symbol": "C5",
+     "id": "HGNC:1331",
+     "label": "complement C5",
+     "synonyms": [
+      "CPAMD4",
+      "C5a",
+      "C5b",
+      "prepro-C5",
+      "C5a anaphylatoxin"
+     ],
+     "uniprot": "P01031"
+    }
+   ],
+   "indications": [
+    {
+     "id": "MONDO:0100244",
+     "label": "paroxysmal nocturnal hemoglobinuria",
+     "synonyms": [
+      "Marchiafava-Micheli disease",
+      "PNH",
+      "acquired paroxysmal nocturnal hemoglobinuria",
+      "hereditary paroxysmal nocturnal hemoglobinuria",
+      "inherited paroxysmal nocturnal hemoglobinuria",
+      "paroxysmal hemoglobinuria"
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "key": "intravenous",
+     "id": "NCIT:C38276",
+     "label": "Intravenous Route of Administration"
+    }
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": {
+      "label": "Hemoglobin",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "g/L"
+    },
+    "ldh_activity": {
+     "analyte": {
+      "label": "Lactate dehydrogenase",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "umol/(min.L)"
+    },
+    "free_drug": {
+     "analyte": {
+      "label": "Eculizumab",
+      "id": "NCIT:C48386"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    },
+    "c3_fragments_fold": {
+     "analyte": {
+      "label": "Erythrocyte-bound C3 fragments",
+      "id": null
+     },
+     "quantity": "fraction",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "1"
+    },
+    "free_c5": {
+     "analyte": {
+      "label": "C5",
+      "id": "HGNC:1331"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    }
+   }
+  },
+  "qspquest_cruikshank_2026_pnh_iptacopan": {
+   "citations": [
+    {
+     "doi": "10.1002/cpt.70317",
+     "pmid": "42141707",
+     "pmcid": "PMC13339265",
+     "title": "Systems Pharmacology Approach to Paroxysmal Nocturnal Hemoglobinuria: Quantitative Framework for Biomarker Dynamics across Multi-Mechanistic Therapies",
+     "journal": "Clinical pharmacology and therapeutics",
+     "year": 2026,
+     "first_author": "Cruikshank"
+    }
+   ],
+   "context": "clinical",
+   "species": [
+    {
+     "id": "NCBITaxon:9606",
+     "label": "Homo sapiens",
+     "synonyms": [
+      "human"
+     ]
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Iptacopan",
+     "id": "NCIT:C156691",
+     "label": "Iptacopan",
+     "synonyms": [
+      "Factor B Inhibitor LNP023",
+      "LNP 023",
+      "LNP-023",
+      "LNP023"
+     ],
+     "modality": "small_molecule"
+    }
+   ],
+   "modalities": [
+    {
+     "key": "small_molecule",
+     "id": "NCIT:C48809",
+     "label": "Small Molecule"
+    }
+   ],
+   "targets": [
+    {
+     "symbol": "CFB",
+     "id": "HGNC:1037",
+     "label": "complement factor B",
+     "synonyms": [
+      "H2-Bf",
+      "BFD",
+      "BF",
+      "properdin factor B",
+      "properdin B"
+     ],
+     "uniprot": "P00751"
+    }
+   ],
+   "indications": [
+    {
+     "id": "MONDO:0100244",
+     "label": "paroxysmal nocturnal hemoglobinuria",
+     "synonyms": [
+      "Marchiafava-Micheli disease",
+      "PNH",
+      "acquired paroxysmal nocturnal hemoglobinuria",
+      "hereditary paroxysmal nocturnal hemoglobinuria",
+      "inherited paroxysmal nocturnal hemoglobinuria",
+      "paroxysmal hemoglobinuria"
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "key": "oral",
+     "id": "NCIT:C38288",
+     "label": "Oral Route of Administration"
+    }
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": {
+      "label": "Hemoglobin",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "g/L"
+    },
+    "ldh_activity": {
+     "analyte": {
+      "label": "Lactate dehydrogenase",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "umol/(min.L)"
+    },
+    "free_drug": {
+     "analyte": {
+      "label": "Iptacopan",
+      "id": "NCIT:C156691"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    },
+    "c3_fragments_fold": {
+     "analyte": {
+      "label": "Erythrocyte-bound C3 fragments",
+      "id": null
+     },
+     "quantity": "fraction",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "1"
+    },
+    "free_factor_b": {
+     "analyte": {
+      "label": "CFB",
+      "id": "HGNC:1037"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    }
+   }
+  },
+  "qspquest_cruikshank_2026_pnh_pegcetacoplan": {
+   "citations": [
+    {
+     "doi": "10.1002/cpt.70317",
+     "pmid": "42141707",
+     "pmcid": "PMC13339265",
+     "title": "Systems Pharmacology Approach to Paroxysmal Nocturnal Hemoglobinuria: Quantitative Framework for Biomarker Dynamics across Multi-Mechanistic Therapies",
+     "journal": "Clinical pharmacology and therapeutics",
+     "year": 2026,
+     "first_author": "Cruikshank"
+    }
+   ],
+   "context": "clinical",
+   "species": [
+    {
+     "id": "NCBITaxon:9606",
+     "label": "Homo sapiens",
+     "synonyms": [
+      "human"
+     ]
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Pegcetacoplan",
+     "id": "NCIT:C121135",
+     "label": "Pegcetacoplan",
+     "synonyms": [
+      "APL 2",
+      "APL-2",
+      "APL2",
+      "Empaveli"
+     ],
+     "modality": null
+    }
+   ],
+   "modalities": [],
+   "targets": [
+    {
+     "symbol": "C3",
+     "id": "HGNC:1318",
+     "label": "complement C3",
+     "synonyms": [
+      "CPAMD1",
+      "ARMD9",
+      "C3a",
+      "C3b",
+      "C3a anaphylatoxin",
+      "complement component C3a",
+      "complement component C3b",
+      "prepro-C3"
+     ],
+     "uniprot": "P01024"
+    }
+   ],
+   "indications": [
+    {
+     "id": "MONDO:0100244",
+     "label": "paroxysmal nocturnal hemoglobinuria",
+     "synonyms": [
+      "Marchiafava-Micheli disease",
+      "PNH",
+      "acquired paroxysmal nocturnal hemoglobinuria",
+      "hereditary paroxysmal nocturnal hemoglobinuria",
+      "inherited paroxysmal nocturnal hemoglobinuria",
+      "paroxysmal hemoglobinuria"
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "key": "subcutaneous",
+     "id": "NCIT:C38299",
+     "label": "Subcutaneous Route of Administration"
+    }
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": {
+      "label": "Hemoglobin",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "g/L"
+    },
+    "ldh_activity": {
+     "analyte": {
+      "label": "Lactate dehydrogenase",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "umol/(min.L)"
+    },
+    "free_drug": {
+     "analyte": {
+      "label": "Pegcetacoplan",
+      "id": "NCIT:C121135"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    },
+    "c3_fragments_fold": {
+     "analyte": {
+      "label": "Erythrocyte-bound C3 fragments",
+      "id": null
+     },
+     "quantity": "fraction",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "1"
+    },
+    "free_c3": {
+     "analyte": {
+      "label": "C3",
+      "id": "HGNC:1318"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    }
+   }
+  },
+  "qspquest_cruikshank_2026_pnh_ravulizumab": {
+   "citations": [
+    {
+     "doi": "10.1002/cpt.70317",
+     "pmid": "42141707",
+     "pmcid": "PMC13339265",
+     "title": "Systems Pharmacology Approach to Paroxysmal Nocturnal Hemoglobinuria: Quantitative Framework for Biomarker Dynamics across Multi-Mechanistic Therapies",
+     "journal": "Clinical pharmacology and therapeutics",
+     "year": 2026,
+     "first_author": "Cruikshank"
+    }
+   ],
+   "context": "clinical",
+   "species": [
+    {
+     "id": "NCBITaxon:9606",
+     "label": "Homo sapiens",
+     "synonyms": [
+      "human"
+     ]
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Ravulizumab",
+     "id": "NCIT:C124657",
+     "label": "Ravulizumab",
+     "synonyms": [
+      "ALXN 1210",
+      "ALXN-1210",
+      "ALXN1210",
+      "Ravulizumab-cwvz",
+      "Ultomiris"
+     ],
+     "modality": "monoclonal_antibody"
+    }
+   ],
+   "modalities": [
+    {
+     "key": "monoclonal_antibody",
+     "id": "NCIT:C20401",
+     "label": "Monoclonal Antibody"
+    }
+   ],
+   "targets": [
+    {
+     "symbol": "C5",
+     "id": "HGNC:1331",
+     "label": "complement C5",
+     "synonyms": [
+      "CPAMD4",
+      "C5a",
+      "C5b",
+      "prepro-C5",
+      "C5a anaphylatoxin"
+     ],
+     "uniprot": "P01031"
+    }
+   ],
+   "indications": [
+    {
+     "id": "MONDO:0100244",
+     "label": "paroxysmal nocturnal hemoglobinuria",
+     "synonyms": [
+      "Marchiafava-Micheli disease",
+      "PNH",
+      "acquired paroxysmal nocturnal hemoglobinuria",
+      "hereditary paroxysmal nocturnal hemoglobinuria",
+      "inherited paroxysmal nocturnal hemoglobinuria",
+      "paroxysmal hemoglobinuria"
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "key": "intravenous",
+     "id": "NCIT:C38276",
+     "label": "Intravenous Route of Administration"
+    }
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": {
+      "label": "Hemoglobin",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "g/L"
+    },
+    "ldh_activity": {
+     "analyte": {
+      "label": "Lactate dehydrogenase",
+      "id": null
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "umol/(min.L)"
+    },
+    "free_drug": {
+     "analyte": {
+      "label": "Ravulizumab",
+      "id": "NCIT:C124657"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    },
+    "c3_fragments_fold": {
+     "analyte": {
+      "label": "Erythrocyte-bound C3 fragments",
+      "id": null
+     },
+     "quantity": "fraction",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "1"
+    },
+    "free_c5": {
+     "analyte": {
+      "label": "C5",
+      "id": "HGNC:1331"
+     },
+     "quantity": "concentration",
+     "matrix": null,
+     "compartment": null,
+     "ucum": "mg/L"
+    }
+   }
+  },
   "qspquest_cui_2024_envafolimab_sc_pdl1_midd": {
    "citations": [
     {

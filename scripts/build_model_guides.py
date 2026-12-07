@@ -104,6 +104,8 @@ def minimal_card(text):
 
 
 def topic(ident):
+    if ident.startswith('qspquest_cruikshank_2026_pnh_'):
+        return 'Paroxysmal nocturnal hemoglobinuria'
     if any(x in ident for x in ['diffdose', 'ubi_']):
         return 'Learning and synthetic mechanisms'
     if 'aav' in ident:

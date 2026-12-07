@@ -18,10 +18,10 @@ class ReleaseBoundaryTests(unittest.TestCase):
     def test_complete_versioned_inventory_preserves_source_only_and_stored_evidence_scope(self):
         result = self.verifier().verify(ROOT)
         self.assertEqual((result["archives"], result["stored_preset_evidence_cases"],
-                          result["selected_stored_preset_evidence_cases"]), (62, 501, 501))
+                          result["selected_stored_preset_evidence_cases"]), (67, 506, 506))
         self.assertEqual(result["current_engine_qualification"], "not_assessed")
         self.assertEqual(result["fitting_native_identity"], "not_assessed")
-        self.assertEqual((result["csv_trajectories"], result["csv_coordinate_only_tables"]), (370, 131))
+        self.assertEqual((result["csv_trajectories"], result["csv_coordinate_only_tables"]), (375, 131))
 
     def test_inspection_holds_explain_each_unavailable_scenario(self):
         library = Library(ROOT)

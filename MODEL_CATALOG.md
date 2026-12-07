@@ -2,7 +2,7 @@
 
 [Start here](README.md) · [Python](tutorials/python-quickstart.md) · [R](tutorials/r-quickstart.md) · [Understand results](tutorials/understand-results.md)
 
-Browse 62 models below, grouped by topic. Use your browser’s Find command to search for a drug,
+Browse 67 models below, grouped by topic. Use your browser’s Find command to search for a drug,
 disease or mechanism. Each model guide lists its experiments and outputs.
 Every model in this catalog can be simulated.
 
@@ -28,6 +28,7 @@ PopPK (population pharmacokinetics) in a model name describes its source; these 
 - [Neurology and immune-cell dynamics](#neurology-and-immune-cell-dynamics)
 - [Oncology, binding and immune mechanisms](#oncology-binding-and-immune-mechanisms)
 - [Other pharmacology and protein distribution](#other-pharmacology-and-protein-distribution)
+- [Paroxysmal nocturnal hemoglobinuria](#paroxysmal-nocturnal-hemoglobinuria)
 
 ## Antibody–drug conjugates and immunotoxins
 
@@ -125,6 +126,16 @@ PopPK (population pharmacokinetics) in a model name describes its source; these 
 | [Lee 2024 SB12/eculizumab healthy-subject PK/PD](models/qspquest_lee_2024_sb12_eculizumab_healthy_poppkpd/0.1.0/MODEL_CARD.md) | Explore SB12/eculizumab PK/PD experiments in healthy subjects. | Runnable · 3 experiments |
 | [Pan/Basu 2020 Pediatric Therapeutic Protein PBPK Reduced Validation Model](models/qspquest_pan_2020_pediatric_tp_pbpk_pk_sim/0.3.0/MODEL_CARD.md) | Explore reduced pediatric therapeutic-protein distribution scenarios. | Runnable · 3 experiments |
 | [Sexton 2024 Lanadelumab HAE Plasma Kallikrein-Kinin QSP](models/qspquest_sexton_2024_lanadelumab_hae_kks_qsp/0.3.0/MODEL_CARD.md) | Explore lanadelumab effects on the kallikrein-kinin system. | Runnable · 1 experiment |
+
+## Paroxysmal nocturnal hemoglobinuria
+
+| Model | What it describes | Availability |
+| --- | --- | --- |
+| [Crovalimab and complement-mediated hemolysis in PNH](models/qspquest_cruikshank_2026_pnh_crovalimab/0.1.0/MODEL_CARD.md) | Simulate C5 inhibition by crovalimab in a mixed PNH erythrocyte population. | Runnable · 1 experiment |
+| [Eculizumab and complement-mediated hemolysis in PNH](models/qspquest_cruikshank_2026_pnh_eculizumab/0.1.0/MODEL_CARD.md) | Simulate C5 inhibition by eculizumab in a mixed PNH erythrocyte population. | Runnable · 1 experiment |
+| [Iptacopan and complement-mediated hemolysis in PNH](models/qspquest_cruikshank_2026_pnh_iptacopan/0.1.0/MODEL_CARD.md) | Simulate factor B inhibition by iptacopan in a mixed PNH erythrocyte population. | Runnable · 1 experiment |
+| [Pegcetacoplan and complement-mediated hemolysis in PNH](models/qspquest_cruikshank_2026_pnh_pegcetacoplan/0.1.0/MODEL_CARD.md) | Simulate C3 inhibition by pegcetacoplan in a mixed PNH erythrocyte population. | Runnable · 1 experiment |
+| [Ravulizumab and complement-mediated hemolysis in PNH](models/qspquest_cruikshank_2026_pnh_ravulizumab/0.1.0/MODEL_CARD.md) | Simulate C5 inhibition by ravulizumab in a mixed PNH erythrocyte population. | Runnable · 1 experiment |
 
 ## Search from the terminal
 

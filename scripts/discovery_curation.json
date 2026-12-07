@@ -610,6 +610,302 @@
     }
    }
   },
+  "qspquest_cruikshank_2026_pnh_crovalimab": {
+   "context": "clinical",
+   "species": [
+    "Homo sapiens"
+   ],
+   "drugs": [
+    {
+     "name": "Crovalimab",
+     "ncit": "Crovalimab",
+     "modality": "monoclonal_antibody"
+    }
+   ],
+   "targets": [
+    "C5"
+   ],
+   "indications": [
+    "paroxysmal nocturnal hemoglobinuria"
+   ],
+   "routes": [
+    "intravenous",
+    "subcutaneous"
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": "Hemoglobin",
+     "quantity": "concentration",
+     "ucum": "g/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "ldh_activity": {
+     "analyte": "Lactate dehydrogenase",
+     "quantity": "concentration",
+     "ucum": "umol/(min.L)",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_drug": {
+     "analyte": "drug:Crovalimab",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "c3_fragments_fold": {
+     "analyte": "Erythrocyte-bound C3 fragments",
+     "quantity": "fraction",
+     "ucum": "1",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_c5": {
+     "analyte": "target:C5",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    }
+   }
+  },
+  "qspquest_cruikshank_2026_pnh_eculizumab": {
+   "context": "clinical",
+   "species": [
+    "Homo sapiens"
+   ],
+   "drugs": [
+    {
+     "name": "Eculizumab",
+     "ncit": "Eculizumab",
+     "modality": "monoclonal_antibody"
+    }
+   ],
+   "targets": [
+    "C5"
+   ],
+   "indications": [
+    "paroxysmal nocturnal hemoglobinuria"
+   ],
+   "routes": [
+    "intravenous"
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": "Hemoglobin",
+     "quantity": "concentration",
+     "ucum": "g/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "ldh_activity": {
+     "analyte": "Lactate dehydrogenase",
+     "quantity": "concentration",
+     "ucum": "umol/(min.L)",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_drug": {
+     "analyte": "drug:Eculizumab",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "c3_fragments_fold": {
+     "analyte": "Erythrocyte-bound C3 fragments",
+     "quantity": "fraction",
+     "ucum": "1",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_c5": {
+     "analyte": "target:C5",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    }
+   }
+  },
+  "qspquest_cruikshank_2026_pnh_iptacopan": {
+   "context": "clinical",
+   "species": [
+    "Homo sapiens"
+   ],
+   "drugs": [
+    {
+     "name": "Iptacopan",
+     "ncit": "Iptacopan",
+     "modality": "small_molecule"
+    }
+   ],
+   "targets": [
+    "CFB"
+   ],
+   "indications": [
+    "paroxysmal nocturnal hemoglobinuria"
+   ],
+   "routes": [
+    "oral"
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": "Hemoglobin",
+     "quantity": "concentration",
+     "ucum": "g/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "ldh_activity": {
+     "analyte": "Lactate dehydrogenase",
+     "quantity": "concentration",
+     "ucum": "umol/(min.L)",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_drug": {
+     "analyte": "drug:Iptacopan",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "c3_fragments_fold": {
+     "analyte": "Erythrocyte-bound C3 fragments",
+     "quantity": "fraction",
+     "ucum": "1",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_factor_b": {
+     "analyte": "target:CFB",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    }
+   }
+  },
+  "qspquest_cruikshank_2026_pnh_pegcetacoplan": {
+   "context": "clinical",
+   "species": [
+    "Homo sapiens"
+   ],
+   "drugs": [
+    {
+     "name": "Pegcetacoplan",
+     "ncit": "Pegcetacoplan",
+     "modality": null
+    }
+   ],
+   "targets": [
+    "C3"
+   ],
+   "indications": [
+    "paroxysmal nocturnal hemoglobinuria"
+   ],
+   "routes": [
+    "subcutaneous"
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": "Hemoglobin",
+     "quantity": "concentration",
+     "ucum": "g/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "ldh_activity": {
+     "analyte": "Lactate dehydrogenase",
+     "quantity": "concentration",
+     "ucum": "umol/(min.L)",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_drug": {
+     "analyte": "drug:Pegcetacoplan",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "c3_fragments_fold": {
+     "analyte": "Erythrocyte-bound C3 fragments",
+     "quantity": "fraction",
+     "ucum": "1",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_c3": {
+     "analyte": "target:C3",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    }
+   }
+  },
+  "qspquest_cruikshank_2026_pnh_ravulizumab": {
+   "context": "clinical",
+   "species": [
+    "Homo sapiens"
+   ],
+   "drugs": [
+    {
+     "name": "Ravulizumab",
+     "ncit": "Ravulizumab",
+     "modality": "monoclonal_antibody"
+    }
+   ],
+   "targets": [
+    "C5"
+   ],
+   "indications": [
+    "paroxysmal nocturnal hemoglobinuria"
+   ],
+   "routes": [
+    "intravenous"
+   ],
+   "readouts": {
+    "hemoglobin": {
+     "analyte": "Hemoglobin",
+     "quantity": "concentration",
+     "ucum": "g/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "ldh_activity": {
+     "analyte": "Lactate dehydrogenase",
+     "quantity": "concentration",
+     "ucum": "umol/(min.L)",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_drug": {
+     "analyte": "drug:Ravulizumab",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    },
+    "c3_fragments_fold": {
+     "analyte": "Erythrocyte-bound C3 fragments",
+     "quantity": "fraction",
+     "ucum": "1",
+     "matrix": null,
+     "compartment": null
+    },
+    "free_c5": {
+     "analyte": "target:C5",
+     "quantity": "concentration",
+     "ucum": "mg/L",
+     "matrix": null,
+     "compartment": null
+    }
+   }
+  },
   "qspquest_cui_2024_envafolimab_sc_pdl1_midd": {
    "context": "clinical",
    "species": [

@@ -1561,6 +1561,86 @@
       "fit_ready": false,
       "evidence_id": "sha256:1b31e4f8e9403979dc3bdb30071eaea96ec983181ba714ffd9c13c6f364a60f0",
       "current_engine_qualification": "not_assessed"
+    },
+    "qspquest_cruikshank_2026_pnh_crovalimab/0.1.0": {
+      "model_id": "qspquest_cruikshank_2026_pnh_crovalimab",
+      "archive_version": "0.1.0",
+      "selected_version": "0.1.0",
+      "archive_sha256": "5f1b42de9f7b595da5c9c60b0b77047a880766f4e206a71efc35e4c79543c618",
+      "availability": "dynamic",
+      "publication_review": "approved",
+      "preset_ids": [
+        "pnh-type-mix"
+      ],
+      "unit_status": "unqualified",
+      "fitting_supported": false,
+      "fit_ready": false,
+      "evidence_id": "sha256:f018d577434221557f272ba5dd2b0ed52e7c3835deac68e49bdbbb967b78656f",
+      "current_engine_qualification": "not_assessed"
+    },
+    "qspquest_cruikshank_2026_pnh_eculizumab/0.1.0": {
+      "model_id": "qspquest_cruikshank_2026_pnh_eculizumab",
+      "archive_version": "0.1.0",
+      "selected_version": "0.1.0",
+      "archive_sha256": "ff604b4fb99eae26f2707e843d901d3ddd9adae905f776267d1d09da67e62b77",
+      "availability": "dynamic",
+      "publication_review": "approved",
+      "preset_ids": [
+        "pnh-type-mix"
+      ],
+      "unit_status": "unqualified",
+      "fitting_supported": false,
+      "fit_ready": false,
+      "evidence_id": "sha256:49c6f13636d2cea7b4d4292b21dc2387a3d6beaff2829151c2919caa0553e36c",
+      "current_engine_qualification": "not_assessed"
+    },
+    "qspquest_cruikshank_2026_pnh_iptacopan/0.1.0": {
+      "model_id": "qspquest_cruikshank_2026_pnh_iptacopan",
+      "archive_version": "0.1.0",
+      "selected_version": "0.1.0",
+      "archive_sha256": "dec47370627786246f120c1ed3b199e9e2ee9a1203e66add5fc0601bbe9ea060",
+      "availability": "dynamic",
+      "publication_review": "approved",
+      "preset_ids": [
+        "pnh-type-mix"
+      ],
+      "unit_status": "unqualified",
+      "fitting_supported": false,
+      "fit_ready": false,
+      "evidence_id": "sha256:dba77dfd77c97abf91e43045c85fa8901eccf7b72d0c08621c85bb40e3626405",
+      "current_engine_qualification": "not_assessed"
+    },
+    "qspquest_cruikshank_2026_pnh_pegcetacoplan/0.1.0": {
+      "model_id": "qspquest_cruikshank_2026_pnh_pegcetacoplan",
+      "archive_version": "0.1.0",
+      "selected_version": "0.1.0",
+      "archive_sha256": "599f91a95459288866be2b6a80777ee7e3aa49cfed1ad200c139830bf76b275d",
+      "availability": "dynamic",
+      "publication_review": "approved",
+      "preset_ids": [
+        "pnh-type-mix"
+      ],
+      "unit_status": "unqualified",
+      "fitting_supported": false,
+      "fit_ready": false,
+      "evidence_id": "sha256:dc11e5dda3e6b16d3f3ba14173c0e97a994c7dbd4b7dcb9ac5fc21f7f39cad68",
+      "current_engine_qualification": "not_assessed"
+    },
+    "qspquest_cruikshank_2026_pnh_ravulizumab/0.1.0": {
+      "model_id": "qspquest_cruikshank_2026_pnh_ravulizumab",
+      "archive_version": "0.1.0",
+      "selected_version": "0.1.0",
+      "archive_sha256": "d31a948cb5d6da09f80012bad09cf4ecb85cceb12514ae15ef9c6003cb31ab43",
+      "availability": "dynamic",
+      "publication_review": "approved",
+      "preset_ids": [
+        "pnh-type-mix"
+      ],
+      "unit_status": "unqualified",
+      "fitting_supported": false,
+      "fit_ready": false,
+      "evidence_id": "sha256:53b311456162b9e1d2c44665367f69a9e03d2ae5abd5f5862983b1126d6c9e93",
+      "current_engine_qualification": "not_assessed"
     }
   }
 }

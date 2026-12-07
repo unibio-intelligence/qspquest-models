@@ -189,7 +189,7 @@ def verify(root=ROOT, *, for_publication=False, native_fitting=False):
         result["model_identities"],
         library.availability_counts["selected_preset_requests"],
         cases,
-    ) == (62, 62, 631, 501)), "release scope changed: " + repr((result["archives"], result["model_identities"], library.availability_counts["selected_preset_requests"], cases)))
+    ) == (67, 67, 636, 506)), "release scope changed: " + repr((result["archives"], result["model_identities"], library.availability_counts["selected_preset_requests"], cases)))
     return result
 
 
