@@ -65,6 +65,7 @@ quantitatively.
 | Plot a result | [Python quickstart](tutorials/python-quickstart.md) or [R quickstart](tutorials/r-quickstart.md) |
 | Find a different drug or mechanism | [Model catalog](MODEL_CATALOG.md), grouped by topic |
 | Compare tumor and systemic occupancy | [Target-gated cargo walkthrough](tutorials/qsp-gated-cargo.md) |
+| Match an adult serum concentration across pediatric weight bands | [Six-month exposure matching with AZD7442](tutorials/exposure-matching.md) |
 | Change a dose or another input | [Experiment guide](tutorials/change-inputs.md) |
 | Inspect units, versions, fitting or saved data | [Technical reference](tutorials/model-format.md) |
 

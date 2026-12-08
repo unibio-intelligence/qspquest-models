@@ -1,0 +1,73 @@
+model faust_2026_azd7442_pediatric_pk
+time_unit = d
+description = "Deterministic combined-serum AZD7442 pharmacokinetics with postmenstrual clearance maturation"
+parameters
+  reference_weight = 70 [kg] fixed
+  reference_absorption = 0.11 [1/d] fixed
+  reference_clearance = 0.0504 [L/d] fixed
+  reference_central_volume = 3.36 [L] fixed
+  reference_peripheral_volume = 1.83 [L] fixed
+  reference_exchange = 0.395 [L/d] fixed
+  gluteal_bioavailability = 0.671 [1] fixed
+  effect_male_on_absorption = 0.543 [1] fixed
+  effect_over65_on_absorption = -0.325 [1] fixed
+  effect_high_bmi_on_absorption = -0.254 [1] fixed
+  effect_diabetes_on_absorption = -0.318 [1] fixed
+  effect_diabetes_on_clearance = 0.198 [1] fixed
+  effect_black_race_on_central_volume = -0.251 [1] fixed
+  effect_thigh_on_bioavailability = 0.416 [1] fixed
+  clearance_fraction_at_term = 0.364 [1] fixed
+  maturation_half_life = 450.66 [d] fixed
+  term_postmenstrual_age = 280 [d] fixed
+covariates
+  body_weight [kg] constant default 55.6 [kg]
+  postmenstrual_age_at_dose [d] constant default 5395.6 [d]
+  age_progression [1] constant default 1 [1]
+  male [1] constant default 0 [1]
+  over65 [1] constant default 0 [1]
+  bmi_at_least_30 [1] constant default 0 [1]
+  diabetes [1] constant default 0 [1]
+  black_race [1] constant default 0 [1]
+  thigh_injection [1] constant default 1 [1]
+individual
+  weight_ratio = body_weight / reference_weight
+  absorption_rate = reference_absorption * exp(effect_male_on_absorption * male + effect_over65_on_absorption * over65 + effect_high_bmi_on_absorption * bmi_at_least_30 + effect_diabetes_on_absorption * diabetes)
+  mature_clearance = reference_clearance * weight_ratio^0.75 * exp(effect_diabetes_on_clearance * diabetes)
+  central_volume = reference_central_volume * weight_ratio * exp(effect_black_race_on_central_volume * black_race)
+  peripheral_volume = reference_peripheral_volume * weight_ratio
+  exchange = reference_exchange * weight_ratio^0.75
+  bioavailability = gluteal_bioavailability * exp(effect_thigh_on_bioavailability * thigh_injection)
+definitions
+  postmenstrual_age = postmenstrual_age_at_dose + age_progression * time
+  maturation = 1 - (1 - clearance_fraction_at_term) * exp(-log(2) * (postmenstrual_age - term_postmenstrual_age) / maturation_half_life)
+  clearance = mature_clearance * maturation
+  serum_level = central / central_volume
+  exchange_flux = exchange * (serum_level - peripheral / peripheral_volume)
+  depot_loss = absorption_rate * depot
+  elimination = clearance * serum_level
+states
+  depot = 0 [mg]
+  central = 0 [mg]
+  peripheral = 0 [mg]
+  eliminated = 0 [mg]
+  auc = 0 [mg.d/L]
+dynamics
+  d/dt(depot) = input_depot - depot_loss
+  d/dt(central) = input_central + bioavailability * depot_loss - exchange_flux - elimination
+  d/dt(peripheral) = exchange_flux
+  d/dt(eliminated) = elimination
+  d/dt(auc) = serum_level
+dosing
+  depot [mg] = 1
+  central [mg] = 1
+outputs
+  concentration = serum_level [mg/L]
+  auc = auc [mg.d/L]
+  depot_amount = depot [mg]
+  central_amount = central [mg]
+  peripheral_amount = peripheral [mg]
+  eliminated_amount = eliminated [mg]
+  effective_clearance = clearance [L/d]
+  maturation_multiplier = maturation [1]
+  im_bioavailability = bioavailability [1]
+end

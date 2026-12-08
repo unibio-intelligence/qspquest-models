@@ -72,7 +72,7 @@ def synonyms(values, exclude=()):
     return out[:25]
 
 
-def ols(label, ontology):
+def ols(label, ontology, exclude=()):
     """The defining-ontology term whose label matches exactly (case-insensitive)."""
     url = ('https://www.ebi.ac.uk/ols4/api/search?' + urllib.parse.urlencode({
         'q': label, 'ontology': ontology, 'exact': 'true', 'rows': 20,
@@ -82,7 +82,8 @@ def ols(label, ontology):
     if len({d['obo_id'] for d in docs}) != 1:
         raise ValueError(f'{ontology}: no unique exact term for {label!r}')
     doc = docs[0]
-    return {'id': doc['obo_id'], 'label': doc['label'], 'synonyms': synonyms(doc.get('synonym'), [doc['label']])}
+    return {'id': doc['obo_id'], 'label': doc['label'],
+            'synonyms': synonyms(doc.get('synonym'), [doc['label'], *exclude])}
 
 
 def hgnc(symbol):
@@ -135,12 +136,13 @@ def source_dois(library, row):
     return [d.lower() for d in dois]
 
 
-def resolve_model(entry, dois):
+def resolve_model(entry, dois, excluded_drug_synonyms):
     if entry['context'] not in CONTEXTS:
         raise ValueError('Unknown context ' + entry['context'])
     drugs = []
     for drug in entry['drugs']:
-        term = ols(drug['ncit'], 'ncit') if drug['ncit'] else {'id': None, 'label': drug['name'], 'synonyms': []}
+        term = (ols(drug['ncit'], 'ncit', excluded_drug_synonyms.get(drug['ncit'], ())) if drug['ncit']
+                else {'id': None, 'label': drug['name'], 'synonyms': []})
         if drug['modality'] is not None and drug['modality'] not in MODALITIES:
             raise ValueError('Unknown modality ' + drug['modality'])
         drugs.append({'name': drug['name'], **term, 'modality': drug['modality']})
@@ -202,14 +204,18 @@ def build():
     sys.path.insert(0, str(ROOT))
     from qspquest_models import Library
     library = Library(ROOT)
-    curation = json.loads(CURATION.read_text())['models']
+    document = json.loads(CURATION.read_text())
+    curation, excluded = document['models'], document.get('excluded_drug_synonyms', {})
+    unknown = set(excluded) - {d['ncit'] for entry in curation.values() for d in entry['drugs']}
+    if unknown:
+        raise ValueError('Synonym exclusions name uncurated NCIt drugs: ' + ', '.join(sorted(unknown)))
     rows = {r['id']: r for r in library.list_models()}
     if set(curation) != set(rows):
         raise ValueError('Curation and catalog model identities differ: '
                          + ', '.join(sorted(set(curation) ^ set(rows))))
     models = {}
     for model_id in sorted(curation):
-        models[model_id] = resolve_model(curation[model_id], source_dois(library.root, rows[model_id]))
+        models[model_id] = resolve_model(curation[model_id], source_dois(library.root, rows[model_id]), excluded)
         print(model_id, file=sys.stderr, flush=True)
     return {'schema': SCHEMA,
             'vocabularies': {'species': 'NCBITaxon', 'indications': 'MONDO', 'drugs': 'NCIt', 'routes': 'NCIt',

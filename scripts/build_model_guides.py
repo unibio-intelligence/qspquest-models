@@ -4,6 +4,7 @@
 SOURCE_REFERENCE.md contains concise source and reuse notices. Edit scientific metadata at its
 source; edit presentation here. Run from any directory after updating a release.
 """
+import argparse
 from pathlib import Path
 import json
 import re
@@ -499,4 +500,6 @@ def build():
 
 
 if __name__ == '__main__':
+    argparse.ArgumentParser(description=__doc__,
+                            formatter_class=argparse.RawDescriptionHelpFormatter).parse_args()
     build()

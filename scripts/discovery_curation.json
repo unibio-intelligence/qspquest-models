@@ -1,6 +1,11 @@
 {
- "_comment": "Reviewed discovery curation. Labels only: scripts/resolve_discovery.py resolves each label to an ontology ID with an exact-label match and writes qspquest_models/discovery.json. A drug without an NCIt concept has ncit null; a target is an HGNC symbol, {\"uniprot\": accession}, {\"chebi\": label} or a hypothetical label.",
+ "_comment": "Reviewed discovery curation. Labels only: scripts/resolve_discovery.py resolves each label to an ontology ID with an exact-label match and writes qspquest_models/discovery.json. A drug without an NCIt concept has ncit null; a target is an HGNC symbol, {\"uniprot\": accession}, {\"chebi\": label} or a hypothetical label. excluded_drug_synonyms maps an NCIt drug label to ontology synonyms omitted from discovery, such as company names.",
  "reviewed": "2026-11-07",
+ "excluded_drug_synonyms": {
+  "Eculizumab": [
+   "Alexion"
+  ]
+ },
  "models": {
   "qspquest_aguilo_lafarga_2026_adalimumab_ibd_poppk_external_validation": {
    "context": "clinical",
